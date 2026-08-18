@@ -1,96 +1,346 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Golden Coast — concept preview</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<div class="note">CONCEPT PREVIEW — reordered flow, more cast + merch, project footer</div>
-
-<div class="frame">
-
-  <canvas id="seaCanvas"></canvas>
-
-  <button class="theme-toggle" id="themeToggle" aria-label="Switch to Tide theme" title="Switch theme">☀</button>
-
-  <section class="hero">
-    <div class="poster-layer poster-sandy"></div>
-    <div class="poster-layer poster-tide"></div>
-    <svg class="hibiscus tl" viewBox="0 0 100 100" fill="none" stroke-width="1.5"><circle cx="50" cy="30" r="14"/><circle cx="50" cy="70" r="14"/><circle cx="30" cy="50" r="14"/><circle cx="70" cy="50" r="14"/></svg>
-    <svg class="hibiscus br" viewBox="0 0 100 100" fill="none" stroke-width="1.5"><circle cx="50" cy="30" r="14"/><circle cx="50" cy="70" r="14"/><circle cx="30" cy="50" r="14"/><circle cx="70" cy="50" r="14"/></svg>
-    <h1>GOLDEN<br>COAST</h1>
-    <div class="thai-title">ฝั่งทอง — an original series concept</div>
-    <svg class="coastline" viewBox="0 0 720 56" preserveAspectRatio="none"><path d="M0,32 Q90,8 180,28 T360,24 T540,32 T720,20 V56 H0 Z" fill="var(--wave)" opacity="0.35"/></svg>
-  </section>
-
-  <section class="storyline">
-    <div class="eyebrow">The story</div>
-    <p>Fah has never had to want anything twice. When his father sends him to run the family's resort for the summer, it feels less like an opportunity and more like a test he never agreed to take.</p>
-    <p style="margin-top:14px;">Khian has spent his whole life on this shoreline. His father's boat, his sister's future, and the reef past the breakwater are the only things he's ever really owned — and the resort's expansion plans put all three at risk.</p>
-    <p style="margin-top:14px;">Neither of them means for it to happen. But between the arguments, the favors owed, and the long walks back from the harbor, something starts to shift — and by the end of the season, staying might mean something different to both of them.</p>
-    <p style="margin-top:14px;">Ten episodes, one shoreline, and a summer neither of them planned for.</p>
-  </section>
-
-  <section class="cast">
-    <div class="eyebrow">Cast</div>
-    <div class="cast-grid">
-      <div class="cast-card"><div class="cast-circle"></div><div class="cast-name">Fah</div><div class="cast-role">the heir</div></div>
-      <div class="cast-card"><div class="cast-circle"></div><div class="cast-name">Khian</div><div class="cast-role">the local</div></div>
-      <div class="cast-card"><div class="cast-circle"></div><div class="cast-name">Aom</div><div class="cast-role">best friend</div></div>
-      <div class="cast-card"><div class="cast-circle"></div><div class="cast-name">Nual</div><div class="cast-role">resort manager</div></div>
-      <div class="cast-card"><div class="cast-circle"></div><div class="cast-name">Prim</div><div class="cast-role">Fah's sister</div></div>
-      <div class="cast-card"><div class="cast-circle"></div><div class="cast-name">Tul</div><div class="cast-role">boat captain</div></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Golden Coast — concept preview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Work+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="note">
+      CONCEPT PREVIEW — reordered flow, more cast + merch, project footer
     </div>
-  </section>
 
-  <section class="episodes">
-    <div class="eyebrow">Episodes (10)</div>
-    <div class="ep-list">
-      <div class="ep-card"><div class="ep-thumb"><div class="ep-play">▶</div></div><div class="ep-info"><div class="ep-title">EP.01 — Arrival</div><div class="ep-meta">0:48:00 min</div><div class="ep-desc">Fah arrives to run his father's resort for the summer and immediately clashes with a local boatman who doesn't answer to him.</div></div></div>
-      <div class="ep-card"><div class="ep-thumb"><div class="ep-play">▶</div></div><div class="ep-info"><div class="ep-title">EP.02 — Low Tide</div><div class="ep-meta">0:46:20 min</div><div class="ep-desc">Khian keeps his distance, but a favor gone wrong forces the two of them onto the same stretch of beach.</div></div></div>
-      <div class="ep-card"><div class="ep-thumb"><div class="ep-play">▶</div></div><div class="ep-info"><div class="ep-title">EP.03 — The Boat House</div><div class="ep-meta">0:49:10 min</div><div class="ep-desc">Khian shows Fah a side of the coast the resort brochures never mention.</div></div></div>
-      <div class="ep-card"><div class="ep-thumb"><div class="ep-play">▶</div></div><div class="ep-info"><div class="ep-title">EP.04 — Storm Warning</div><div class="ep-meta">0:47:45 min</div><div class="ep-desc">A storm rolls in and traps them both under the same roof for the night.</div></div></div>
-      <div class="ep-card"><div class="ep-thumb"><div class="ep-play">▶</div></div><div class="ep-info"><div class="ep-title">EP.05 — Golden Coast</div><div class="ep-meta">0:52:00 min</div><div class="ep-desc">A quiet evening on the beach tips the balance between the two of them.</div></div></div>
-      <div class="ep-card"><div class="ep-thumb"><div class="ep-play">▶</div></div><div class="ep-info"><div class="ep-title">EP.06 — High Season</div><div class="ep-meta">0:47:30 min</div><div class="ep-desc">Peak season hits the resort, and Fah has to choose between the job and the person distracting him from it.</div></div></div>
-      <div class="ep-card"><div class="ep-thumb"><div class="ep-play">▶</div></div><div class="ep-info"><div class="ep-title">EP.07 — Riptide</div><div class="ep-meta">0:49:50 min</div><div class="ep-desc">A close call in the water changes what Fah is willing to risk.</div></div></div>
-      <div class="ep-card"><div class="ep-thumb"><div class="ep-play">▶</div></div><div class="ep-info"><div class="ep-title">EP.08 — The Lighthouse</div><div class="ep-meta">0:48:15 min</div><div class="ep-desc">Away from the resort, Fah and Khian finally say what they've been avoiding.</div></div></div>
-      <div class="ep-card"><div class="ep-thumb"><div class="ep-play">▶</div></div><div class="ep-info"><div class="ep-title">EP.09 — Undertow</div><div class="ep-meta">0:50:40 min</div><div class="ep-desc">Old obligations resurface, and the expansion plans threaten to pull them apart.</div></div></div>
-      <div class="ep-card"><div class="ep-thumb"><div class="ep-play">▶</div></div><div class="ep-info"><div class="ep-title">EP.10 — Home Shore</div><div class="ep-meta">0:53:20 min</div><div class="ep-desc">Summer ends, and both of them have to decide what home actually means.</div></div></div>
+    <div class="frame">
+      <canvas id="seaCanvas"></canvas>
+
+      <button
+        class="theme-toggle"
+        id="themeToggle"
+        aria-label="Switch to Tide theme"
+        title="Switch theme"
+      >
+        ☀
+      </button>
+
+      <section class="hero">
+        <div class="poster-layer poster-sandy"></div>
+        <div class="poster-layer poster-tide"></div>
+        <svg
+          class="hibiscus tl"
+          viewBox="0 0 100 100"
+          fill="none"
+          stroke-width="1.5"
+        >
+          <circle cx="50" cy="30" r="14" />
+          <circle cx="50" cy="70" r="14" />
+          <circle cx="30" cy="50" r="14" />
+          <circle cx="70" cy="50" r="14" />
+        </svg>
+        <svg
+          class="hibiscus br"
+          viewBox="0 0 100 100"
+          fill="none"
+          stroke-width="1.5"
+        >
+          <circle cx="50" cy="30" r="14" />
+          <circle cx="50" cy="70" r="14" />
+          <circle cx="30" cy="50" r="14" />
+          <circle cx="70" cy="50" r="14" />
+        </svg>
+        <h1>GOLDEN<br />COAST</h1>
+        <div class="thai-title">ฝั่งทอง — an original series concept</div>
+        <svg class="coastline" viewBox="0 0 720 56" preserveAspectRatio="none">
+          <path
+            d="M0,32 Q90,8 180,28 T360,24 T540,32 T720,20 V56 H0 Z"
+            fill="var(--wave)"
+            opacity="0.35"
+          />
+        </svg>
+      </section>
+
+      <section class="storyline">
+        <div class="eyebrow">The story</div>
+        <p>
+          Fah has never had to want anything twice. When his father sends him to
+          run the family's resort for the summer, it feels less like an
+          opportunity and more like a test he never agreed to take.
+        </p>
+        <p style="margin-top: 14px">
+          Khian has spent his whole life on this shoreline. His father's boat,
+          his sister's future, and the reef past the breakwater are the only
+          things he's ever really owned — and the resort's expansion plans put
+          all three at risk.
+        </p>
+        <p style="margin-top: 14px">
+          Neither of them means for it to happen. But between the arguments, the
+          favors owed, and the long walks back from the harbor, something starts
+          to shift — and by the end of the season, staying might mean something
+          different to both of them.
+        </p>
+        <p style="margin-top: 14px">
+          Ten episodes, one shoreline, and a summer neither of them planned for.
+        </p>
+      </section>
+
+      <section class="cast">
+        <div class="eyebrow">Cast</div>
+        <div class="cast-grid">
+          <div class="cast-card">
+            <div class="cast-circle"></div>
+            <div class="cast-name">Fah</div>
+            <div class="cast-role">the heir</div>
+          </div>
+          <div class="cast-card">
+            <div class="cast-circle"></div>
+            <div class="cast-name">Khian</div>
+            <div class="cast-role">the local</div>
+          </div>
+          <div class="cast-card">
+            <div class="cast-circle"></div>
+            <div class="cast-name">Aom</div>
+            <div class="cast-role">best friend</div>
+          </div>
+          <div class="cast-card">
+            <div class="cast-circle"></div>
+            <div class="cast-name">Nual</div>
+            <div class="cast-role">resort manager</div>
+          </div>
+          <div class="cast-card">
+            <div class="cast-circle"></div>
+            <div class="cast-name">Prim</div>
+            <div class="cast-role">Fah's sister</div>
+          </div>
+          <div class="cast-card">
+            <div class="cast-circle"></div>
+            <div class="cast-name">Tul</div>
+            <div class="cast-role">boat captain</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="episodes">
+        <div class="eyebrow">Episodes (10)</div>
+        <div class="ep-list">
+          <div class="ep-card">
+            <div class="ep-thumb"><div class="ep-play">▶</div></div>
+            <div class="ep-info">
+              <div class="ep-title">EP.01 — Arrival</div>
+              <div class="ep-meta">0:48:00 min</div>
+              <div class="ep-desc">
+                Fah arrives to run his father's resort for the summer and
+                immediately clashes with a local boatman who doesn't answer to
+                him.
+              </div>
+            </div>
+          </div>
+          <div class="ep-card">
+            <div class="ep-thumb"><div class="ep-play">▶</div></div>
+            <div class="ep-info">
+              <div class="ep-title">EP.02 — Low Tide</div>
+              <div class="ep-meta">0:46:20 min</div>
+              <div class="ep-desc">
+                Khian keeps his distance, but a favor gone wrong forces the two
+                of them onto the same stretch of beach.
+              </div>
+            </div>
+          </div>
+          <div class="ep-card">
+            <div class="ep-thumb"><div class="ep-play">▶</div></div>
+            <div class="ep-info">
+              <div class="ep-title">EP.03 — The Boat House</div>
+              <div class="ep-meta">0:49:10 min</div>
+              <div class="ep-desc">
+                Khian shows Fah a side of the coast the resort brochures never
+                mention.
+              </div>
+            </div>
+          </div>
+          <div class="ep-card">
+            <div class="ep-thumb"><div class="ep-play">▶</div></div>
+            <div class="ep-info">
+              <div class="ep-title">EP.04 — Storm Warning</div>
+              <div class="ep-meta">0:47:45 min</div>
+              <div class="ep-desc">
+                A storm rolls in and traps them both under the same roof for the
+                night.
+              </div>
+            </div>
+          </div>
+          <div class="ep-card">
+            <div class="ep-thumb"><div class="ep-play">▶</div></div>
+            <div class="ep-info">
+              <div class="ep-title">EP.05 — Golden Coast</div>
+              <div class="ep-meta">0:52:00 min</div>
+              <div class="ep-desc">
+                A quiet evening on the beach tips the balance between the two of
+                them.
+              </div>
+            </div>
+          </div>
+          <div class="ep-card">
+            <div class="ep-thumb"><div class="ep-play">▶</div></div>
+            <div class="ep-info">
+              <div class="ep-title">EP.06 — High Season</div>
+              <div class="ep-meta">0:47:30 min</div>
+              <div class="ep-desc">
+                Peak season hits the resort, and Fah has to choose between the
+                job and the person distracting him from it.
+              </div>
+            </div>
+          </div>
+          <div class="ep-card">
+            <div class="ep-thumb"><div class="ep-play">▶</div></div>
+            <div class="ep-info">
+              <div class="ep-title">EP.07 — Riptide</div>
+              <div class="ep-meta">0:49:50 min</div>
+              <div class="ep-desc">
+                A close call in the water changes what Fah is willing to risk.
+              </div>
+            </div>
+          </div>
+          <div class="ep-card">
+            <div class="ep-thumb"><div class="ep-play">▶</div></div>
+            <div class="ep-info">
+              <div class="ep-title">EP.08 — The Lighthouse</div>
+              <div class="ep-meta">0:48:15 min</div>
+              <div class="ep-desc">
+                Away from the resort, Fah and Khian finally say what they've
+                been avoiding.
+              </div>
+            </div>
+          </div>
+          <div class="ep-card">
+            <div class="ep-thumb"><div class="ep-play">▶</div></div>
+            <div class="ep-info">
+              <div class="ep-title">EP.09 — Undertow</div>
+              <div class="ep-meta">0:50:40 min</div>
+              <div class="ep-desc">
+                Old obligations resurface, and the expansion plans threaten to
+                pull them apart.
+              </div>
+            </div>
+          </div>
+          <div class="ep-card">
+            <div class="ep-thumb"><div class="ep-play">▶</div></div>
+            <div class="ep-info">
+              <div class="ep-title">EP.10 — Home Shore</div>
+              <div class="ep-meta">0:53:20 min</div>
+              <div class="ep-desc">
+                Summer ends, and both of them have to decide what home actually
+                means.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="merch">
+        <div class="eyebrow">Merch</div>
+        <div class="merch-grid">
+          <div class="merch-card">
+            <div class="merch-photo">
+              <div class="heart">♡</div>
+              <div class="rating">★ 4.9</div>
+            </div>
+            <div class="merch-info">
+              <div class="merch-name">Coastline tee</div>
+              <div class="merch-price">$28</div>
+            </div>
+          </div>
+          <div class="merch-card">
+            <div class="merch-photo">
+              <div class="heart">♡</div>
+              <div class="rating">★ 5.0</div>
+            </div>
+            <div class="merch-info">
+              <div class="merch-name">Postmark tote</div>
+              <div class="merch-price">$22</div>
+            </div>
+          </div>
+          <div class="merch-card">
+            <div class="merch-photo">
+              <div class="heart">♡</div>
+              <div class="rating">★ 4.8</div>
+            </div>
+            <div class="merch-info">
+              <div class="merch-name">Hibiscus pin set</div>
+              <div class="merch-price">$14</div>
+            </div>
+          </div>
+          <div class="merch-card">
+            <div class="merch-photo">
+              <div class="heart">♡</div>
+              <div class="rating">★ 4.7</div>
+            </div>
+            <div class="merch-info">
+              <div class="merch-name">Boat House mug</div>
+              <div class="merch-price">$16</div>
+            </div>
+          </div>
+          <div class="merch-card">
+            <div class="merch-photo">
+              <div class="heart">♡</div>
+              <div class="rating">★ 4.9</div>
+            </div>
+            <div class="merch-info">
+              <div class="merch-name">Golden Coast cap</div>
+              <div class="merch-price">$24</div>
+            </div>
+          </div>
+          <div class="merch-card">
+            <div class="merch-photo">
+              <div class="heart">♡</div>
+              <div class="rating">★ 5.0</div>
+            </div>
+            <div class="merch-info">
+              <div class="merch-name">Tide poster print</div>
+              <div class="merch-price">$18</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about">
+        <div class="eyebrow">About this project</div>
+        <p>
+          Golden Coast is a portfolio piece — a fan-made concept series page
+          built to show what a GMMTV-style production site could look like end
+          to end.
+        </p>
+        <div class="about-links">
+          <a
+            class="link-pill"
+            href="https://github.com/Kriti55455/Golden-Coast.git"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub repo</a
+          >
+          <a
+            class="link-pill"
+            href="https://github.com/Kriti55455"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Portfolio</a
+          >
+          <a class="link-pill" href="mailto:kritisaini55455@gmail.com"
+            >Contact</a
+          >
+        </div>
+      </section>
+
+      <footer>
+        Golden Coast — an original fan-made concept, tonally inspired by GMMTV's
+        Never Let Me Go. Not affiliated with or endorsed by GMMTV.
+      </footer>
     </div>
-  </section>
 
-  <section class="merch">
-    <div class="eyebrow">Merch</div>
-    <div class="merch-grid">
-      <div class="merch-card"><div class="merch-photo"><div class="heart">♡</div><div class="rating">★ 4.9</div></div><div class="merch-info"><div class="merch-name">Coastline tee</div><div class="merch-price">$28</div></div></div>
-      <div class="merch-card"><div class="merch-photo"><div class="heart">♡</div><div class="rating">★ 5.0</div></div><div class="merch-info"><div class="merch-name">Postmark tote</div><div class="merch-price">$22</div></div></div>
-      <div class="merch-card"><div class="merch-photo"><div class="heart">♡</div><div class="rating">★ 4.8</div></div><div class="merch-info"><div class="merch-name">Hibiscus pin set</div><div class="merch-price">$14</div></div></div>
-      <div class="merch-card"><div class="merch-photo"><div class="heart">♡</div><div class="rating">★ 4.7</div></div><div class="merch-info"><div class="merch-name">Boat House mug</div><div class="merch-price">$16</div></div></div>
-      <div class="merch-card"><div class="merch-photo"><div class="heart">♡</div><div class="rating">★ 4.9</div></div><div class="merch-info"><div class="merch-name">Golden Coast cap</div><div class="merch-price">$24</div></div></div>
-      <div class="merch-card"><div class="merch-photo"><div class="heart">♡</div><div class="rating">★ 5.0</div></div><div class="merch-info"><div class="merch-name">Tide poster print</div><div class="merch-price">$18</div></div></div>
-    </div>
-  </section>
-
-  <section class="about">
-    <div class="eyebrow">About this project</div>
-    <p>Golden Coast is a portfolio piece — a fan-made concept series page built to show what a GMMTV-style production site could look like end to end.</p>
-    <div class="about-links">
-      <a class="link-pill" href="#" target="_blank" rel="noopener">GitHub repo</a>
-      <a class="link-pill" href="https://github.com/Kriti55455" target="_blank" rel="noopener">Portfolio</a>
-      <a class="link-pill" href="mailto:kritisaini55455@gmail.com">Contact</a>
-    </div>
-  </section>
-
-  <footer>Golden Coast — an original fan-made concept, tonally inspired by GMMTV's Never Let Me Go. Not affiliated with or endorsed by GMMTV.</footer>
-
-</div>
-
-<script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
