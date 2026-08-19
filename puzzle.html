@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Coast — Puzzle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="puzzle.css">
+</head>
+<body>
+
+<button class="theme-toggle" id="themeToggle" aria-label="Switch to Tide theme" title="Switch theme">☀</button>
+
+<div class="wrap">
+  <a class="back-link" href="index.html">← Back to Golden Coast</a>
+  <h1>Piece Together the Coast</h1>
+  <div class="thai-title">a Golden Coast mini game</div>
+
+  <div class="controls">
+    <label>
+      Poster
+      <select id="posterSelect">
+        <option value="sandy">Sandy</option>
+        <option value="tide">Tide</option>
+      </select>
+    </label>
+    <label>
+      Difficulty
+      <select id="sizeSelect">
+        <option value="3">Easy (3×3)</option>
+        <option value="4" selected>Medium (4×4)</option>
+        <option value="5">Hard (5×5)</option>
+      </select>
+    </label>
+    <button id="shuffleBtn">New puzzle</button>
+  </div>
+
+  <div class="status" id="status">Drag pieces from the tray into the matching spot.</div>
+
+  <div class="game-area">
+    <div class="board" id="board"></div>
+    <div class="tray" id="tray"></div>
+  </div>
+
+  <div class="win-banner" id="winBanner">🎉 Solved it! <button id="playAgainBtn">Play again</button></div>
+</div>
+
+<script src="puzzle.js"></script>
+</body>
+</html>
