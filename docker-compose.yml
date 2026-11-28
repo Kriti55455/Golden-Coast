@@ -1,0 +1,14 @@
+services:
+  web:
+    build: .
+    image: golden-coast:latest
+    container_name: golden-coast
+    ports:
+      - "80:80"
+    # Auto-recovery: Docker restarts the container if it crashes
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
